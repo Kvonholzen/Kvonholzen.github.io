@@ -1,0 +1,59 @@
+name: "Katie Von Holzen's Website"
+navbar:
+  title: "Home"
+  left:
+    - text: "About Me"
+      href: About_Me.html
+    - text: "Contact"
+      href: Contact.html
+    - text: "CV"
+      href: CV.html
+    - text: "Research"
+      href: Research.html
+    - text: "Teaching"
+      href: Teaching.html
+    - text: "Tutorials"
+      menu:
+        - text: "Tutorials Overview"
+          href: Tutorials.html
+        - text: "Open Sesame"
+        - text: "Getting Started with Open Sesame"
+          href: Tutorials_Open_Sesame_start.html
+        - text: "Lexical Decision Task"
+          href: Tutorials_Open_Sesame_Lexical_decision.html 
+        - text: "Lexical Decision Task (online)"
+          href: Tutorials_Open_Sesame_Lexical_decision_OSWeb.html 
+        - text: "Word Spotting Task"
+          href: Tutorials_Open_Sesame_Word_Spotting.html
+        - text: "Audio Stimuli Preparation"
+        - text: "Noise reduction, segmenting, and extracting audio stimuli in Praat"
+          href: Tutorials_Audio_Praat_segmentation.html
+        - text: "Eye-tracking"
+        - text: "Tutorial for loading, cleaning, and analyzing eye-tracking data"
+          href: Tutorials_eye_tracking_bookdown.html
+        - text: "HowTo Cluster-based Permutation Tests"
+          href: Macquarie_Presentation_buddy.html
+        - text: "RLadies Nonparametric Permutation Clusters"
+          href: Tutorials_eye_tracking_Cluster_RLadies.html
+        - text: "EEG and ERPs"
+        - text: "Analyzing EEG data using EEGlab"
+          href: Tutorials_eeg_erp_EEGlab_guide.html 
+        - text: "Meta-science"
+        - text: "Introduction to Meta-analyses: Mispronunciation Sensitivity"
+          href: Tutorials_Intro_to_Meta_Analysis.html
+    - text: "Media"
+      href: Media.html      
+output_dir: "."
+output:
+  html_document:
+    theme: yeti
+    highlight: textmate
+#    include:
+#      after_body: _footer.html
+
+# website tutorial
+# https://jules32.github.io/rmarkdown-website-tutorial/index.html
+
+# for drop-down navigation
+# https://bookdown.org/yihui/rmarkdown/rmarkdown-site.html#site-navigation
+

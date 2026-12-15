@@ -1,0 +1,25 @@
+---
+title: "Ini-Seg"
+---
+
+----
+
+This is a landing page catch-all for RMarkdown produced HTML files pertaining to the Ini-Seg project.
+
+
+# Lexical Transparency
+
+[Preregistration.](https://osf.io/dsg57)
+
+
+Exploratory analysis excluding children who do well on non-cognate words on the English CLT (preregistered exclusion): [Link](Ini_Seg/Lexical_Transparency_Exploratory.html)
+
+Exploratory analysis including children who do well on non-cognate words on the English CLT (non-preregistered exclusion): [Link](Ini_Seg/Lexical_Transparency_Exploratory_WithAll_Eng_CLT.html)
+
+# Phonotactics
+
+[Preregistration.](https://osf.io/58bhv)
+
+Exploratory analysis excluding children who do well on non-cognate words on the English CLT (preregistered exclusion): [Link](Ini_Seg/Phonotactics_Exploratory.html)
+
+Exploratory analysis including children who do well on non-cognate words on the English CLT (non-preregistered exclusion): [Link](Ini_Seg/Phonotactics_Exploratory_WithAll_Eng_CLT.html)
